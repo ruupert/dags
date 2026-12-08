@@ -54,13 +54,15 @@ def entsoe_el():
     )
 
     @task.virtualenv(
-        requirements=["entsoe-py",
-                    "pandas==2.3.1",
-                    "numpy==2.3.1",
-                    "PyYAML==6.0",
-                    "requests>=2.31.0",
-                    "psycopg2-binary==2.9.6",
-                    "pyarrow==21.0.0"], 
+        requirements=[
+                "entsoe-py",
+                "pandas>=2.2,<3",
+                "numpy>=2.0,<3",
+                "PyYAML>=6.0.2,<7",
+                "requests>=2.31.0,<3",
+                "psycopg2-binary>=2.9.6,<3",
+                "pyarrow>=20,<22"
+        ],
         system_site_packages=False,
         queue="cves"
     )
