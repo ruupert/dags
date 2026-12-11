@@ -80,7 +80,7 @@ def fmi_el():
     @task.virtualenv(
         requirements=['numpy>=2,<3',
                     'rasterio>=1.5.0,<1.6',
-                    'fmiopendata==0.6.0'],
+                    'fmiopendata==0.5.0'],
         system_site_packages=False,
         task_id="extract_fmi_obs"
     )
